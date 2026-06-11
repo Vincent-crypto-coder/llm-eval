@@ -1,0 +1,24 @@
+# LLM Eval 配置
+models:
+  - name: qwen-turbo
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    api_key: ${DASHSCOPE_API_KEY}
+    model: qwen-turbo
+
+  - name: deepseek-chat
+    base_url: https://api.deepseek.com
+    api_key: ${DEEPSEEK_API_KEY}
+    model: deepseek-chat
+
+# 评分方式: exact(精确匹配) / semantic(语义相似度) / llm(LLM裁判)
+scorer: exact
+# scorer 为 llm 时，用哪个模型当裁判
+judge_model:
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  api_key: ${DASHSCOPE_API_KEY}
+  model: qwen-plus
+
+# 并发数
+concurrency: 5
+# 超时（秒）
+timeout: 30

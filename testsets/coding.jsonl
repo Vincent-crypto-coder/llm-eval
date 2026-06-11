@@ -1,0 +1,10 @@
+{"question": "Python中如何反转一个列表？", "expected": "list.reverse() 或 list[::-1]", "category": "Python"}
+{"question": "SQL中如何查询不重复的值？", "expected": "SELECT DISTINCT", "category": "SQL"}
+{"question": "Git如何撤销最后一次提交？", "expected": "git reset HEAD~1", "category": "Git"}
+{"question": "Python中如何读取文件内容？", "expected": "open() 和 read()", "category": "Python"}
+{"question": "Linux中如何查看当前目录的文件？", "expected": "ls", "category": "Linux"}
+{"question": "JavaScript中如何定义一个函数？", "expected": "function 关键字或箭头函数", "category": "JavaScript"}
+{"question": "Python中列表和元组的区别是什么？", "expected": "列表可变，元组不可变", "category": "Python"}
+{"question": "HTTP的GET和POST方法有什么区别？", "expected": "GET获取数据，POST提交数据", "category": "网络"}
+{"question": "Docker中如何查看运行中的容器？", "expected": "docker ps", "category": "Docker"}
+{"question": "Python中如何处理异常？", "expected": "try except", "category": "Python"}

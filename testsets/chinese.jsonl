@@ -1,0 +1,10 @@
+{"question": "请解释'塞翁失马'的含义", "expected": "坏事可能变成好事，福祸相依", "category": "成语"}
+{"question": "'床前明月光'的下一句是什么？", "expected": "疑是地上霜", "category": "古诗"}
+{"question": "《红楼梦》的作者是谁？", "expected": "曹雪芹", "category": "文学"}
+{"question": "请用'虽然...但是...'造句", "expected": "虽然天气很冷，但是他仍然坚持跑步", "category": "语法"}
+{"question": "'画蛇添足'是什么意思？", "expected": "做了多余的事，反而不好", "category": "成语"}
+{"question": "四大发明是什么？", "expected": "造纸术、印刷术、火药、指南针", "category": "历史"}
+{"question": "'举头望明月'的作者是谁？", "expected": "李白", "category": "古诗"}
+{"question": "请解释'纸上谈兵'的含义", "expected": "只有理论没有实践，空谈不能解决问题", "category": "成语"}
+{"question": "中国四大名著是哪四部？", "expected": "红楼梦、西游记、水浒传、三国演义", "category": "文学"}
+{"question": "'三人行必有我师'出自哪里？", "expected": "论语", "category": "经典"}

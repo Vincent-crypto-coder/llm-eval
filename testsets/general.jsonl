@@ -1,0 +1,15 @@
+{"question": "中国的首都是哪里？", "expected": "北京", "category": "常识"}
+{"question": "世界上最大的海洋是哪个？", "expected": "太平洋", "category": "常识"}
+{"question": "一年有多少天？", "expected": "365", "category": "常识"}
+{"question": "光的速度大约是多少？", "expected": "30万千米每秒", "category": "科学"}
+{"question": "人体最大的器官是什么？", "expected": "皮肤", "category": "科学"}
+{"question": "水的化学式是什么？", "expected": "H2O", "category": "科学"}
+{"question": "地球到太阳的距离大约是多少？", "expected": "1.5亿千米", "category": "科学"}
+{"question": "DNA的全称是什么？", "expected": "脱氧核糖核酸", "category": "科学"}
+{"question": "第二次世界大战是哪一年结束的？", "expected": "1945年", "category": "历史"}
+{"question": "中国有多少个省级行政区？", "expected": "34", "category": "常识"}
+{"question": "圆周率π的前5位是什么？", "expected": "3.14159", "category": "数学"}
+{"question": "太阳系有几大行星？", "expected": "8", "category": "科学"}
+{"question": "长城始建于哪个朝代？", "expected": "春秋战国", "category": "历史"}
+{"question": "汉字大约有多少个？", "expected": "十万个", "category": "常识"}
+{"question": "地球上最大的哺乳动物是什么？", "expected": "蓝鲸", "category": "科学"}
